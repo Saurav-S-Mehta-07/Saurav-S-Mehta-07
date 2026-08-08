@@ -1,6 +1,6 @@
 # Saurav Singh Mehta
 
-Full-Stack Web Developer Intern @ TBI-GEHU
+Ex-Full-Stack Web Developer Intern @ TBI-GEHU
 
 BCA (AI & Data Science) @ GEHU'27
 
