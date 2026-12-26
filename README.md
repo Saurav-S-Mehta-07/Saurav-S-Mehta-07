@@ -75,30 +75,6 @@
 
 ---
 
-## 🚀 Featured Projects
-
-**01. Wanderlust — Property Discovery Platform**
-
-An MVC-based property discovery platform with interactive maps, advanced search, secure authentication, cloud image uploads, and AI-powered RAG recommendations.
-
-`Node.js` `Express.js` `MongoDB` `LangChain.js` `Groq`
-
-**02. NeuralArt — Deep Learning Image Stylization**
-
-A neural style transfer application using pretrained VGG architecture to transform images into artistic compositions.
-
-`Python` `PyTorch` `VGG` `Flask` `Deep Learning`
-
-
-**03. SnapClass — Multimodal AI Attendance System**
-
-An AI-powered attendance system combining facial recognition, voice recognition, and QR-based enrollment.
-
-`Python` `Streamlit` `Supabase` `SVM` `Computer Vision`
-
-
----
-
 <div align="center">
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:172554,100:0D1117&height=100&section=footer"/>
