@@ -2,8 +2,6 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:172554,100:2563EB&height=190&section=header&text=Saurav%20Singh%20Mehta&fontSize=42&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn" />
 
-<h3>Hi, I'm Saurav Singh Mehta 👋</h3>
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=600&lines=BCA+%7C+Artificial+Intelligence+%26+Data+Science;Full+Stack+Web+Developer;AI+%2F+ML+Enthusiast;Exploring+Generative+AI+%26+Agentic+AI;Building+Practical+Software+Solutions" />
 
 <p>
